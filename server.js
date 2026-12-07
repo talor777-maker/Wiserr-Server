@@ -15,7 +15,7 @@ const HARDCODED_CODES = new Set([
   'Sam2026','Lior2026','Cme2026','Ori2026','Illy2026',
   'Kira2026','Israely2026','Eran2026','Liat2026','Yilan2026',
   'Michal2026','Nitzan2026','Moshe2026','Revi2026','Keren2026',
-  'Noa2026','Ezer2026','Sarit2026','Galit2026','Eshi2026',
+  'Noa2026','Ezer2026','Sarit2026','Galit2026','Eshi2026','Tamar2026',
   'Vered2026','Dana2026','Michalcopy2026','Orna2026','Ehud2026','oshri2026','amir2026','Ruty2026','Eli2026','Rotem2026','Oleg2026','Marcelo2026'
 ]);
 
