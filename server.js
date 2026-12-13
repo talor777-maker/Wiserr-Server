@@ -10,7 +10,7 @@ const ADMIN_CODE = process.env.ADMIN_CODE || 'ADMIN2026';
 
 // ── Access codes (hardcoded + env) ──────────────────────────────────────────
 const HARDCODED_CODES = new Set([
-  'Asaf2026','Yagil2026','Avi2026','Haggai2026','Izhar2026','Ikvit2026'
+  'Asaf2026','Yagil2026','Avi2026','Haggai2026','Izhar2026','Ikvit2026',
   'Eyal2026','Yaron2026','David2026','Ariel2026','Esti2026',
   'Sam2026','Lior2026','Cme2026','Ori2026','Illy2026',
   'Kira2026','Israely2026','Eran2026','Liat2026','Yilan2026',
